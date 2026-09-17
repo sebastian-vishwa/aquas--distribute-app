@@ -46,7 +46,7 @@ class _LoginScreenState extends State<LoginScreen> {
         MaterialPageRoute(
           builder: (context) => const WebDashboardScreen(
             title: "Manager Portal",
-            webUrl: "https://hurulumart.com/admin/login.php",
+            webUrl: "https://hurulumart.com/aquas/manager.php",
           ),
         ),
       );
@@ -58,7 +58,7 @@ class _LoginScreenState extends State<LoginScreen> {
         MaterialPageRoute(
           builder: (context) => const WebDashboardScreen(
             title: "Customer Dashboard",
-            webUrl: "https://hurulumart.com/register/c_login.php",
+            webUrl: "https://hurulumart.com/aquas/customer.php",
           ),
         ),
       );
