@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "aquas"
+rootProject.name = "Aquas"
 include(":app")
- 
